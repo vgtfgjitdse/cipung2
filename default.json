@@ -1,0 +1,17 @@
+{
+  "identifier": "default",
+  "windows": [
+    "cat",
+    "panel"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-position",
+    "core:window:allow-outer-position",
+    "core:window:allow-outer-size",
+    "core:window:allow-scale-factor",
+    "core:window:allow-cursor-position",
+    "core:window:allow-monitor-from-point",
+    "core:window:allow-set-ignore-cursor-events"
+  ]
+}
